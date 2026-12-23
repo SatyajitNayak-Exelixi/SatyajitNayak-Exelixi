@@ -29,12 +29,6 @@ I build scalable cloud infrastructure, automate engineering workflows, and devel
   </tr>
 </table>
 
-## 🚀 Delivery highlights
-
-- **Ingram Micro** — moved **Apigee** API management from a vendor-managed setup to an in-house team.
-- **Vodafone** — migrated **on-premises services to AWS** and automated deployments end-to-end with CI/CD.
-- **Global Payments** — built automated pipelines for **YAZARA** and **GPTOM**, set up Dev/QA for **Kubernetes agent validation in Google Antigravity**, and automated security-tool deployment on VMs.
-
 ## 🧰 Tech stack
 
 **Cloud**<br/>
