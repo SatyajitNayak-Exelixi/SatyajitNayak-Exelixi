@@ -8,7 +8,7 @@
   <a href="mailto:satyajit.nayak2602@gmail.com"><img src="assets/btn-email.png" alt="Email me" height="70" /></a>
 </p>
 
-I build scalable cloud infrastructure, automate engineering workflows, and develop intelligent AI-powered solutions. My work spans **DevOps, Cloud Engineering, Infrastructure Automation, Python, RAG architectures and AI Agents** — with around **7 years** of hands-on delivery across AWS, GCP and Azure.
+I build scalable cloud infrastructure, automate engineering workflows, and develop intelligent AI-powered solutions. My work spans **DevOps, Cloud Engineering, Infrastructure Automation, Python, RAG architectures and AI Agents** — with hands-on delivery across AWS, GCP and Azure.
 
 > **Engineering reliable infrastructure, automating complexity, and building intelligent solutions.**
 
